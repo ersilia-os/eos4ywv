@@ -1,0 +1,41 @@
+{
+  "eos_id": "eos4ywv",
+  "slug": "macaw",
+  "task": "Representation",
+  "subtask": "Featurization",
+  "status": "extracted",
+  "caveat": "The 500 molecules are the reference points the embedding is measured against. Ersilia chose them from ChEMBL; how they were chosen and from which release was not recorded.",
+  "licence_note": "ChEMBL is CC BY-SA 3.0.",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "full",
+  "data_match": "exact",
+  "libraries": [
+    {
+      "name": "macaw-landmarks",
+      "status": "stored",
+      "dataset_role": "reference-set",
+      "dataset": "500 landmark molecules from a diverse ChEMBL set chosen by Ersilia (diverse_chmbl_set.smi; release not recorded)",
+      "file": "data/landmarks.csv",
+      "n_rows": 500,
+      "label_type": "none",
+      "n_excluded": 0,
+      "n_dropped": 0,
+      "n_unparseable_smiles": 0,
+      "source": "https://github.com/ersilia-os/eos4ywv/blob/4ad7e35fc8b1daecefedd880b97ecbe808bbb732/model/checkpoints/macaw_chembl_trained.joblib",
+      "source_key": "landmark SMILES (_resmiles)",
+      "data_license": "CC-BY-SA-3.0",
+      "data_license_source": "https://chembl.gitbook.io/chembl-interface-documentation/about",
+      "data_license_basis": "database-terms",
+      "reason": "MACAW places a molecule by its distances to these landmarks.",
+      "evidence": "macaw_chmbl_trained.joblib.meta.json: 500 landmarks, 100 dimensions, random_state 42 (October record)",
+      "confidence": "medium",
+      "note": "The original .smi file was not published; the SMILES were read from the model file."
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-24"
+  }
+}
